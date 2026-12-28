@@ -11,6 +11,14 @@ Dar change ahi lakhvo, navu sauthi upar. Format:
 - Pushed to: theme name/ID athva "local only"
 ```
 
+## 2026-12-29: Product card photo moto ane pura
+
+- Card photo have original 3:4 ratio ma, crop nathi. Collection ane search page par desktop card size `large`.
+- Files: `templates/*.json`
+- Admin ma manual step: badha product photos 3:4 ratio ma (ochha ma ochha 1200x1600) mukva
+- Test: collection page 1280px ane 390px, Theme Check
+- Pushed to: fakt temporary development theme (`theme dev` preview)
+
 ## 2026-12-28: Phase 2, header, footer, Home, product card
 
 - Home na sections, dark footer (logo, menu, contact, email signup), WhatsApp links, store na logo/favicon/Instagram.
