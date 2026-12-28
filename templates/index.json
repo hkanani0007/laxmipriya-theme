@@ -12,22 +12,42 @@
     "hero_jVaWmY": {
       "type": "hero",
       "blocks": {
+        "eyebrow_lpd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chikan embroidery kurtis</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "font": "var(--font-accent--family)",
+            "font_size": "0.75rem",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "line_height": "normal",
+            "text_color": "{{ settings.color_palette.gold }}"
+          },
+          "blocks": {}
+        },
         "text_YLPk4p": {
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>Browse our latest products</p>",
+            "text": "<h1>Tradition in Every Thread</h1>",
             "text_color": "{{ settings.color_palette.background }}",
             "width": "fit-content",
             "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
+            "alignment": "center",
+            "type_preset": "h1",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "line_height": "normal",
             "letter_spacing": "normal",
             "case": "none",
-            "wrap": "pretty",
+            "wrap": "balance",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -38,16 +58,31 @@
           },
           "blocks": {}
         },
+        "sub_lpd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Traditional craft, made for everyday comfort and style.</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "text_color": "{{ settings.color_palette.background }}"
+          },
+          "blocks": {}
+        },
         "button_H9gpTf": {
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "Shop all",
+            "label": "Shop kurtis",
             "link": "shopify://collections/all",
             "open_in_new_tab": false,
             "style_class": "button-custom",
-            "custom_button_background": "rgba(0,0,0,0)",
-            "custom_button_text": "{{ settings.color_palette.background }}",
+            "custom_button_background": "{{ settings.color_palette.background }}",
+            "custom_button_text": "{{ settings.color_palette.foreground }}",
             "custom_button_border": "{{ settings.color_palette.background }}",
             "width": "fit-content",
             "custom_width": 100,
@@ -58,7 +93,9 @@
         }
       },
       "block_order": [
+        "eyebrow_lpd",
         "text_YLPk4p",
+        "sub_lpd",
         "button_H9gpTf"
       ],
       "name": "t:names.hero",
@@ -76,20 +113,115 @@
         "vertical_alignment": "flex-end",
         "align_baseline": true,
         "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "flex-end",
-        "gap": 24,
-        "section_width": "page-width",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 20,
+        "section_width": "full-width",
         "section_height": "medium",
         "section_height_custom": 50,
-        "background_color": "rgba(0,0,0,0)",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "toggle_overlay": true,
-        "overlay_color": "#12121266",
+        "overlay_color": "#2F1B1080",
         "overlay_style": "solid",
         "gradient_direction": "to bottom",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 100,
-        "padding-block-end": 72
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "marquee_lpd": {
+      "type": "marquee",
+      "blocks": {
+        "m1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chikan embroidery</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "wrap": "nowrap",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "font": "var(--font-heading--family)",
+            "font_size": "1.25rem"
+          },
+          "blocks": {}
+        },
+        "d1": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 14,
+            "icon_color": "{{ settings.color_palette.gold_dark }}"
+          },
+          "blocks": {}
+        },
+        "m2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Everyday comfort</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "wrap": "nowrap",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "font": "var(--font-heading--family)",
+            "font_size": "1.25rem"
+          },
+          "blocks": {}
+        },
+        "d2": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 14,
+            "icon_color": "{{ settings.color_palette.gold_dark }}"
+          },
+          "blocks": {}
+        },
+        "m3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Traditional craft</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "wrap": "nowrap",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "font": "var(--font-heading--family)",
+            "font_size": "1.25rem"
+          },
+          "blocks": {}
+        },
+        "d3": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 14,
+            "icon_color": "{{ settings.color_palette.gold_dark }}"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "m1",
+        "d1",
+        "m2",
+        "d2",
+        "m3",
+        "d3"
+      ],
+      "settings": {
+        "movement_direction": "normal",
+        "background_color": "{{ settings.color_palette.surface }}",
+        "gap_between_elements": 32,
+        "padding-block-start": 16,
+        "padding-block-end": 16
       }
     },
     "product_list_fa6P9H": {
@@ -131,11 +263,11 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h2>Shop our kurtis</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
-                "type_preset": "h4",
+                "type_preset": "h3",
                 "font": "var(--font-body--family)",
                 "line_height": "normal",
                 "letter_spacing": "normal",
@@ -176,7 +308,7 @@
           "name": "t:names.product_card",
           "static": true,
           "settings": {
-            "product_card_gap": 4,
+            "product_card_gap": 8,
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
@@ -191,11 +323,11 @@
               "type": "_product-card-gallery",
               "name": "t:names.product_card_media",
               "settings": {
-                "image_ratio": "adapt",
+                "image_ratio": "portrait",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
-                "border_radius": 0,
+                "border_radius": 4,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -210,9 +342,9 @@
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
-                "type_preset": "rte",
+                "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "1rem",
+                "font_size": "0.875rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
@@ -234,10 +366,10 @@
                 "show_sale_price_first": true,
                 "show_installments": false,
                 "show_tax_info": false,
-                "type_preset": "h6",
+                "type_preset": "custom",
                 "width": "100%",
                 "alignment": "left",
-                "font": "var(--font-body--family)",
+                "font": "var(--font-subheading--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
@@ -266,21 +398,267 @@
         "columns": 4,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "rows_gap": 24,
+        "columns_gap": 16,
+        "rows_gap": 32,
         "icons_style": "arrow",
         "icons_shape": "none",
         "section_width": "page-width",
         "horizontal_alignment": "flex-start",
         "gap": 28,
         "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "collections_lpd": {
+      "type": "collection-list",
+      "disabled": true,
+      "blocks": {
+        "head_lpd": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 12,
+            "width": "fill",
+            "width_mobile": "fill",
+            "height": "fit",
+            "padding-block-start": 0,
+            "padding-block-end": 0
+          },
+          "blocks": {
+            "t": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Shop by collection</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "wrap": "pretty",
+                "padding-block-start": 0,
+                "padding-block-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "t"
+          ]
+        },
+        "static-collection-card": {
+          "type": "_collection-card",
+          "static": true,
+          "settings": {
+            "placement": "below_image",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-end",
+            "collection_card_gap": 8,
+            "border": "none",
+            "border_radius": 4
+          },
+          "blocks": {
+            "collection-card-image": {
+              "type": "_collection-card-image",
+              "static": true,
+              "settings": {
+                "image_ratio": "portrait"
+              },
+              "blocks": {}
+            },
+            "collection-title": {
+              "type": "collection-title",
+              "settings": {
+                "type_preset": "h5"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "collection-title"
+          ]
+        }
+      },
+      "block_order": [
+        "head_lpd"
+      ],
+      "settings": {
+        "collection_list": [],
+        "layout_type": "grid",
+        "columns": 4,
+        "mobile_columns": "2",
+        "columns_gap": 16,
+        "rows_gap": 24,
+        "max_collections": 4,
+        "section_width": "page-width",
+        "gap": 28,
+        "padding-block-start": 0,
+        "padding-block-end": 64
+      }
+    },
+    "story_lpd": {
+      "type": "section",
+      "blocks": {
+        "e": {
+          "type": "text",
+          "settings": {
+            "text": "<p>LaxmiPriyaDesign</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "font": "var(--font-accent--family)",
+            "font_size": "0.75rem",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "line_height": "normal",
+            "text_color": "{{ settings.color_palette.gold_dark }}"
+          },
+          "blocks": {}
+        },
+        "h": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Traditional craft, everyday comfort</h2>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h2",
+            "wrap": "balance",
+            "padding-block-start": 0,
+            "padding-block-end": 0
+          },
+          "blocks": {}
+        },
+        "p": {
+          "type": "text",
+          "settings": {
+            "text": "<p>LaxmiPriyaDesign brings elegant chikan embroidery kurtis for women, blending traditional craft with everyday comfort and style.</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0
+          },
+          "blocks": {}
+        },
+        "b": {
+          "type": "button",
+          "settings": {
+            "label": "Explore the collection",
+            "link": "shopify://collections/all",
+            "open_in_new_tab": false,
+            "style_class": "button-secondary",
+            "width": "fit-content",
+            "width_mobile": "fit-content"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "e",
+        "h",
+        "p",
+        "b"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 20,
+        "section_width": "page-width",
+        "section_height": "",
+        "background_media": "none",
+        "padding-block-start": 72,
+        "padding-block-end": 72,
+        "background_color": "{{ settings.color_palette.surface }}"
+      }
+    },
+    "whatsapp_lpd": {
+      "type": "section",
+      "blocks": {
+        "i": {
+          "type": "icon",
+          "settings": {
+            "icon": "whatsapp",
+            "width": 40,
+            "icon_color": "{{ settings.color_palette.gold_dark }}"
+          },
+          "blocks": {}
+        },
+        "h": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Need help choosing?</h2>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0
+          },
+          "blocks": {}
+        },
+        "p": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ask us about size, colour or your order on WhatsApp.</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "wrap": "pretty",
+            "padding-block-start": 0,
+            "padding-block-end": 0
+          },
+          "blocks": {}
+        },
+        "b": {
+          "type": "button",
+          "settings": {
+            "label": "Chat on WhatsApp",
+            "link": "https://wa.me/919328904914",
+            "open_in_new_tab": true,
+            "style_class": "button",
+            "width": "fit-content",
+            "width_mobile": "fit-content"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "i",
+        "h",
+        "p",
+        "b"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "background_media": "none",
+        "padding-block-start": 72,
+        "padding-block-end": 72
       }
     }
   },
   "order": [
     "hero_jVaWmY",
-    "product_list_fa6P9H"
+    "marquee_lpd",
+    "product_list_fa6P9H",
+    "collections_lpd",
+    "story_lpd",
+    "whatsapp_lpd"
   ]
 }

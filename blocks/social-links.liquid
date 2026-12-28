@@ -19,6 +19,12 @@
       assign link_url = block.settings[link_key]
       assign render_icon = true
 
+      # Fall back to the links saved in Settings > Brand when the block setting is empty.
+      if link_url == blank
+        assign brand_key = link_key | remove: '_url'
+        assign link_url = shop.brand.metafields.social_links[brand_key].value
+      endif
+
       if link_url != blank
         # Map setting names to platform names for display and icon purposes
         case link_key

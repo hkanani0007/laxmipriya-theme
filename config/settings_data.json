@@ -110,7 +110,10 @@
       "surface": "#F6EDDE",
       "gold": "#D9A321",
       "gold_dark": "#8A5A0B"
-    }
+    },
+    "logo": "shopify://shop_images/logo.png",
+    "favicon": "shopify://shop_images/favicon.png",
+    "mobile_quick_add": true
   },
   "presets": {
     "Horizon": {

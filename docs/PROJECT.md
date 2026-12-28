@@ -16,8 +16,10 @@ Theme code lakhvana technical rules [AGENTS.md](../AGENTS.md) ma chhe. Badha cha
 | Customers | Indian women ane girls |
 | Price range | ₹600 - ₹1200 |
 | Logo | `docs/brand/logo.png` (gold, transparent), favicon `docs/brand/favicon.png` |
-| Phone | +91 93289 04914 (WhatsApp par chhe ke nahi te confirm karvu) |
+| WhatsApp / phone | +91 93289 04914 |
 | Email | Laxmipriyadesign888@gmail.com |
+| Instagram | instagram.com/laxmipriya_design (Settings > Brand mathi aave chhe) |
+| Slogan | Tradition in Every Thread |
 | Live theme | Horizon `#171218763973` (approval vagar touch nahi) |
 | Work theme | Horizon `#171218436293` (unpublished) |
 
@@ -121,8 +123,8 @@ Status: `TODO`, `IN PROGRESS`, `REVIEW`, `DONE`
 | Phase | Kaam | Tamare Admin ma karvanu | Status |
 |---|---|---|---|
 | 0. Setup | Audit, aa docs, live theme confirm, unpublished theme | CLI login | DONE |
-| 1. Design system | Colors, fonts, buttons, spacing, logo | Theme settings > Logo ma `docs/brand/` ni logo ane favicon upload | REVIEW |
-| 2. Header, footer, Home | Announcement, menu layout, hero, collections, brand story | Images; menus banavva | TODO |
+| 1. Design system | Colors, fonts, buttons, spacing, logo | Theme settings > Logo ma `docs/brand/` ni logo ane favicon upload | DONE |
+| 2. Header, footer, Home | Announcement, menu layout, hero, collections, brand story | Hero photo, collections, menus, product publish | REVIEW |
 | 3. Catalog ane shopping pages | Product fields, variants, tags, metafields, menu plan; Collection, Product, Cart pages | Products, collections, metafields banavva | TODO |
 | 4. Info pages | About, Contact, FAQ, Track Order, WhatsApp button | Pages banavi template select karvo | TODO |
 | 5. Policies | Privacy, Terms, Shipping, Return/Refund drafts | Review karine Settings > Policies ma mukva | TODO |
@@ -151,6 +153,16 @@ Badhu Theme settings ma chhe, code ma nahi. Hex value page ma sidhi lakhva karta
 - Corners 4px. Button: primary filled brown, secondary outline.
 - Header dark rakhvo: logo na gold ane "Design" text light background par barabar vanchata nathi.
 
+### Home, header, footer (Phase 2)
+
+- Logo ane favicon: store Files ni `logo.png` ane `favicon.png`. Badalva: Theme settings > Logo and favicon.
+- Social links: Settings > Brand mathi automatic. Footer ni social links block ma URL nakho to te pehla vaprashe.
+- Home order: hero, marquee, products, collections (hidden), brand story, WhatsApp help.
+- Hero ma photo na hoy to dark brown background dekhay. Photo Customize > Hero ma mukvo.
+- "Shop by collection" section hidden chhe. Collections banya pachhi Customize ma pasand karine show karvu.
+- Sale badge asli price ane compare-at price parthi `-20%` batave chhe. Compare-at price sachi juni price j hovi joiye.
+- Core Liquid badlayeli files (theme update vakhte dhyan rakhvu): `blocks/_product-card-gallery.liquid`, `blocks/social-links.liquid`, `sections/hero.liquid`.
+
 ## 7. Order workflow (Phase 6 ma detail)
 
 1. Customer order kare, prepaid athva COD.
@@ -171,9 +183,12 @@ Nakki karvanu: payment gateway, COD charge/limit, courier, shipping rates, GST r
 - [ ] Product ane banner photos
 - [ ] Brand story (sachi vigat)
 - [x] Phone ane email
-- [ ] Phone WhatsApp par chhe? Support timing?
+- [x] WhatsApp number
+- [ ] Support timing?
+- [ ] Products Online Store par publish karva (28 Dec: storefront par 0 dekhay chhe)
+- [ ] Store name spelling "Lxmipriyadesign" sudharvu (Settings > General)
 - [ ] Kurti fabric, sizes, size chart, colors
-- [ ] Sacha social media links
+- [x] Instagram link
 
 **Phase 5-6 pehla**
 - [ ] Legal business name, address
