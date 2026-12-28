@@ -484,6 +484,7 @@
 <div
   id="Hero-{{ section.id }}"
   class="hero{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}{% if no_blocks_auto_height %} hero--no-blocks-auto-height{% endif %}{% if blocks_auto_height %} hero--blocks-auto-height{% endif %}{% if section.settings.stack_media_on_mobile %} hero--stack-mobile{% endif %}"
+  data-media-position="{{ section.settings.media_vertical_position }}"
   style="
     --hero-border-style: {{ section.settings.border }};
     --hero-border-width: {{ section.settings.border_width }}px;
@@ -688,6 +689,10 @@
     overflow: hidden;
     position: relative;
     z-index: var(--layer-base);
+  }
+
+  [data-media-position='top'] .hero__media {
+    object-position: center top;
   }
 
   /* Mobile/Desktop media visibility */
@@ -1167,6 +1172,22 @@
         }
       ],
       "default": "page-width"
+    },
+    {
+      "type": "select",
+      "id": "media_vertical_position",
+      "label": "t:settings.image_position",
+      "options": [
+        {
+          "value": "center",
+          "label": "t:options.center"
+        },
+        {
+          "value": "top",
+          "label": "t:options.top"
+        }
+      ],
+      "default": "center"
     },
     {
       "type": "select",
